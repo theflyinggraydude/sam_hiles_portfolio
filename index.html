@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <title>The John website?</title>
+  </head>
+  <style>
+    h1 {
+        text-align: center;
+    }
+  </style>
+  <body>
+    <main class="container">
+      <h1>Welcome to the john website?</h1>
+      <form onsubmit="openByKeyword(event)">
+        <input type="text" id="keywordInput" placeholder="Type horse_site, switch_base , or profile">
+    </form>
+        <button class="outline">this button  might do something?</button>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque congue nulla quis urna dignissim placerat. Nunc elit ipsum, feugiat non urna vel, malesuada venenatis erat. Suspendisse egestas turpis nisl, nec rutrum nulla finibus ac. Duis venenatis metus et pharetra maximus. Praesent in sapien auctor, convallis nibh id, commodo sapien. Curabitur accumsan ornare metus, eget interdum purus. Sed fringilla mollis semper. Etiam libero ipsum, ultrices in urna et, consectetur congue diam. Sed quis metus justo. Donec accumsan vel enim ac porttitor. </p>
+        <h2>this is just a template for a portfolio website</h2>
+    </main>
+    <script>
+  function openByKeyword(event) {
+    event.preventDefault();
+
+    const word = document.getElementById('keywordInput').value.trim().toLowerCase();
+
+    const sites = {
+      horse_site: 'https://theflyinggraydude.github.io/EVILHORSEWEBSITE/',
+      switch_base: 'https://github.com/theflyinggraydude/gravity-switch-base',
+      profile: 'https://github.com/theflyinggraydude'
+    };
+
+    if (sites[word]) {
+      window.open(sites[word], '_blank');
+    } else {
+      alert('No website found for that word!');
+    }
+  }
+</script>
+  </body>
+</html>
